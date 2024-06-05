@@ -4,6 +4,7 @@
 <br/>
 
 <p style="color:red"> 글씨색 변경 </p>
+<span style="background-color:#fff5b1"> 노란형광펜 </span>
 
 ## 로그인
 ### 테스트 케이스
