@@ -3,6 +3,7 @@
 2. 네트워크 에러 반환 시 반응 체크
 <br/>
 
+`<span style="color:red"> 글씨색 변경 </span>`
 <span style="color:red"> 글씨색 변경 </span>
 
 ## 로그인
